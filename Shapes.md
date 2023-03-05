@@ -79,7 +79,7 @@ will spawn an ellipse moved by 90 blocks along the x axis.
 
 ### Ellipse
 An ellipse has 2 custom settings being radiusX and the radiusY. These can be set to any positive decimale number.<br />
-![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/ellipse.png)<br />
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/polygon.png)<br />
 for example:
 ```YAML
 myUniqueShape:
@@ -114,7 +114,8 @@ myUniqueShape:
 ```
 will spawn a sphere with a radius of 3.
 ### Torus
-Homer Simpsons favorite shape is the torus, to create on all you have to do is set its toroidal radius, its poloidal radius and the density
+Homer Simpsons favorite shape is the torus, to create one all you have to do is set its toroidal radius (R), its poloidal (r) radius and the density.
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/torus.png)
 
 ### Orbits
 
