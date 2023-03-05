@@ -105,7 +105,17 @@ myUniqueShape:
 will generate a pentagon with a radius of 5 with 5 particles on each side.
 
 ### Sphere
+A sphere is easy to use and only requires one extra setting and that's its radius. The radius can be set by adding the key `radius:` wich can be set to any positive decimal number and has a default value of 1.<br />
+for example:
+```YAML
+myUniqueShape:
+  shapeType: sphere
+  radius: 3
+```
+will spawn a sphere with a radius of 3.
 ### Torus
+Homer Simpsons favorite shape is the torus, to create on all you have to do is set its toroidal radius, its poloidal radius and the density
+
 ### Orbits
 
 ## Shape trees
