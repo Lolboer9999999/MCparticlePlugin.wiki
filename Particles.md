@@ -84,7 +84,7 @@ A list of directional particles can be found [here](https://github.com/Lolboer99
 **SPELL_MOB particles**
 
 When using the particle SPELL_MOB or SPELL_MOB_AMBIENT you can set a custom RGB color value. This is done by setting the amount to 0 and adding the key `color:`.<br />
-The values of red, green and blue each range from 0 to 255.<br />
+The values of red, green and blue each range from 0 to 255 and will default to 255.<br />
 for example:
 ```
 thisIsMyCustomParticle:
@@ -124,7 +124,8 @@ thisIsMyCustomParticle:
       blue: 255
     size: 0.5
 ```
-will spawn a purple REDSTONE particle half the size of a regular one.
+will spawn a purple REDSTONE particle half the size of a regular one.<br />
+The color will default to white and the size will default to 1.0.
 
 **DUST_COLOR_TRANSITION particles**
 
@@ -137,7 +138,7 @@ thisIsMyCustomParticle:
       red: 255
       green: 0
       blue: 255
-    colorEND:
+    colorEnd:
       red: 0
       green: 0
       blue: 0
@@ -145,3 +146,5 @@ thisIsMyCustomParticle:
 ```
 
 will spawn a particle similar to the one in the REDSTONE example but instead of staying purple it will fade to black.
+Both colors will default to white and the size will default to 1.0.
+
