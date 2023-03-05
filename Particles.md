@@ -1,5 +1,65 @@
 # Particles
 This plugin can use all particles listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).
 ## how to set up your own particles
-First you need to create a file called particle.yml and place it in a folder called skills at ./plugins/Minimap/skills/particle.yml.
-The config file uses the .yml structure more info on how to use that can be found [here](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml).
+### initial setup
+First you need to create a file called particle.yml and place it in a folder called skills at ./plugins/Minimap/skills/particle.yml.<br />
+The config file uses the .yml structure more info on how to use that can be found [here](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml).<br />
+At the top of your file you need to add a key called `Particles:` this will hold all the different particles you make.<br />
+### basic particles
+A particle can be added by adding a new key with the **unique** name of your particle.
+
+for example:
+
+```
+Particles:
+  thisIsMyCustomParticle:
+```
+Each particle has some extra settings you can change to get the exact particle you want. These are added beneath the name of your particle like so.
+```
+Particles:
+  thisIsMyCustomParticle:
+    type: 
+    amount: 
+    forceRender:
+    particleVelocity:  
+    randomOffset:
+      x: 
+      y: 
+      z: 
+```
+
+**type: defaults to SMALL_FLAME**
+
+This setting is used to select what minecraft particle you want to use as a base. There are a variety of options defined [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).
+to choose a particle simply type the name of the particle in full caps after the key like this `type: SMALL_FLAME`
+
+**amount: defaults to 1**
+
+This is the amount of particles that will spawn, for example `amount: 10` will spawn 10 particles. This setting accepts any positive whole number and setting this to 0 will enable the use of the setting particleVelocity.
+
+**forceRender: defaults to false**
+
+This setting can be either true or false. Setting it to true will force particles to render further and will encourage the playersclient to render particles regardless  of their ingame settings.
+
+**randomOffset: defaults to x=0.0, y=0.0, z=0.0**
+
+This setting will define the range of where particles can spawn and can be visualized as a cuboid around the spawn origin where the amount of particles previously defined can spawn at random locations.
+
+![image](https://user-images.githubusercontent.com/73173825/222954887-01cec8e8-120a-49e2-80b5-4d78fe0e6f4d.png)
+
+The length of the sides of the cuboid are defined by the x, y and z values wich can each range from 0.0 to any positive number smaller then 2147483647.
+
+for example:
+
+```
+randomOffset:
+  x: 1.0
+  y: 1.0
+  z: 1.0
+```
+
+will randomly spawn the particles in a 1*1*1 cube.
+
+**particleVelocity: defaults to 0**
+
+If amount is set to 0 it will spawn one particle with this speed applied
