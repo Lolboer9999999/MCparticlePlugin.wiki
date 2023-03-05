@@ -15,7 +15,7 @@ for example:
 Shapes:
   myUniqueShape:
 ```
-Then the settings can be added underneath the name of your shape.
+Then the settings can be added underneath the name of your shape. The different settings are:
 #### shapeType
 This is one of the most important settings as this is where you chose what type of shape you want to use. Its values can be ellipse, polygon, sphere or torus (= not case sensitive).<br />
 for example:
@@ -26,6 +26,61 @@ Shapes:
 ```
 will create an ellipse.
 
+#### Amount
+This is the amount of particles that will be spawned. It can be any whole positive number bigger than 0, though it is recommended to keep this as low as possible to increase performance. To use it simply add a key called `amount:`<br />
+for example
+```
+Shapes:
+  myUniqueShape: 
+    shapeType: ellipse
+    amount: 20
+```
+will spawn 20 particles spread evenly in the shape of an ellipse.<br />
+The default value of amount is 10.
+
+#### Particles
+This setting is where you select the particles you made in [this section of the guide](https://github.com/Lolboer9999999/MCparticlePlugin/wiki/Particles).
+To use it you need to add the key `particles:` and add the unique name of all the particles you want to use.<br />
+for example:
+```
+Shapes:
+  myUniqueShape: 
+    shapeType: ellipse
+    particles:
+      - myUniqueParticle1
+      - myUniqueParticle2
+```
+will spawn 10 particles of the type myUniqueParticle1 and 10 particles of the type myUniqueParticle2.<br />
+This list is not case sensitive so capital letters cannot be used to differentiate between 2 particles.
+
+#### AngularOffset
+This is the relative rotation the shape will spawn at. To use it add a key called `angularOffset:` and set its yaw, pitch, and roll values.
+The unit of these values is degrees and setting it to 360 is the same as 0 as it is a full rotation. You can use both positive and negative numbers and whole or decimal numbers.<br />
+for example:
+```
+Shapes:
+  myUniqueShape:
+    shapeType: ellipse
+    angularOffset:
+      yaw: 90
+      pitch: 0
+      roll: 0
+```
+will spawn an ellipse rotated by 90°.
+
+#### LinearOffset
+This setting is similar to angularOffset but instead of rotating it moves your shape. To use it add a key called `linearOffset:` and set its x, y, and z values. You can use both positive and negative numbers and whole or decimal numbers.<br />
+for example:
+```
+Shapes:
+  myUniqueShape:
+    shapeType: ellipse
+    linearOffset:
+      x: 90
+      y: 0
+      z: 0
+```
+will spawn an ellipse moved by 90 blocks along the x axis.
 
 ### Ellipse
 ### Polygon
