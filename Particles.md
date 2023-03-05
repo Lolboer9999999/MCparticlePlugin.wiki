@@ -61,7 +61,7 @@ will randomly spawn the particles in a 1 by 1 by 1 cube.
 
 ### Special particles
 
-**Directional particles**
+#### Directional particles
 
 For directional particles if amount is set to 0 it will spawn one particle with the value of the key extraValue applied as speed and instead of spawning the particle at a random location it will use randomOffset as a direction vector for the particle to fly to. randomOffset will also accept negative numbers when used as direction.
 extraValue can be set to any positive number.
@@ -81,7 +81,7 @@ particleVelocity: 10
 will spawn a particle with velocity 10 flyinging in the direction x=1, y=-1,z=1.<br />
 A list of directional particles can be found [here](https://github.com/Lolboer9999999/MCparticlePlugin/wiki/Directional-particles).
 
-**SPELL_MOB particles**
+#### SPELL_MOB particles
 
 When using the particle SPELL_MOB or SPELL_MOB_AMBIENT you can set a custom RGB color value. This is done by setting the amount to 0 and adding the key `color:`.<br />
 The values of red, green and blue each range from 0 to 255 and will default to 255.<br />
@@ -98,7 +98,7 @@ thisIsMyCustomParticle:
 will spawn a yellow particle.<br />
 If you use a custom color the key randomOffset will be ignored.
 
-**NOTE particles**
+#### NOTE particles
 
 When using NOTE particles it is possible to set the color to 1 of 24 predefined colors. This is done by setting the key amount to 0 and by setting the value of the key extraValue to a number between 0 and 24.<br />
 for example:
@@ -111,7 +111,7 @@ thisIsMyCustomParticle:
 will spawn a red note.<br />
 If you use a custom color the key randomOffset will be ignored.
 
-**REDSTONE particles**
+#### REDSTONE particles
 
 REDSTONE particles work just like regular particles but with extra settings to change the color and size. To change the color all you have to do is add the key `color:` and set it's red,green and blue values to a number ranging from 0 to 255. To change the size you need to add the key `size:` and set it to any positive value.<br />
 for example:
@@ -127,7 +127,7 @@ thisIsMyCustomParticle:
 will spawn a purple REDSTONE particle half the size of a regular one.<br />
 The color will default to white and the size will default to 1.0.
 
-**DUST_COLOR_TRANSITION particles**
+#### DUST_COLOR_TRANSITION particles
 
 DUST_COLOR_TRANSITION particles work exactly the same as REDSTONE particles with the only difference being that their color changes over time. To set the color the particle needs to change to you have to add the key `colorEnd` and set it's red,green and blue values to a number ranging from 0 to 255.<br />
 for example:
