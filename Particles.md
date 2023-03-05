@@ -145,6 +145,17 @@ thisIsMyCustomParticle:
     size: 0.5
 ```
 
-will spawn a particle similar to the one in the REDSTONE example but instead of staying purple it will fade to black.
+will spawn a particle similar to the one in the REDSTONE example but instead of staying purple it will fade to black.<br />
 Both colors will default to white and the size will default to 1.0.
 
+#### Material Particles
+
+For the particles ITEM_CRACK, BLOCK_CRACK, BLOCK_DUST,BLOCK_MARKER and FALLING_DUST it is possible to change the texture based on the selected block material. You can select a material by adding the key `material:` and setting it to on of the materials found in [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). **CAUTION** for all particles but ITEM_CRACK you can only use materials that are placeable blocks.<br />
+for example
+```
+thisIsMyCustomParticle:
+    type: ITEM_CRACK
+    material: STONE
+```
+will spawn a particle colored with parts of the texture of stone.<br />
+The key material will default to DIRT.
