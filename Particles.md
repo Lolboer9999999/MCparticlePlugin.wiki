@@ -80,5 +80,5 @@ particleVelocity: 10
 ```
 
 will spawn a particle with velocity 10 flyinging in the direction x=1, y=-1,z=1.<br />
-A list of directional particles can be found here.
+A list of directional particles can be found [here](https://github.com/Lolboer9999999/MCparticlePlugin/wiki/Directional-particles).
 
