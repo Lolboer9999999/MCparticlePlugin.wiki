@@ -111,3 +111,17 @@ thisIsMyCustomParticle:
 will spawn a red note.<br />
 If you use a custom color the key randomOffset will be ignored.
 
+**REDSTONE particles**
+
+REDSTONE particles work just like regular particles but with extra settings to change the color and size. To change the color all you have to do is add the key `color:` and set it's red,green and blue values to a number ranging from 0 to 255. To change the size you need to add the key `size:` and set it to any positive value.<br />
+for example:
+```
+thisIsMyCustomParticle:
+    type: REDSTONE    
+    color:
+      red: 255
+      green: 0
+      blue: 255
+    size: 0.5
+```
+will spawn a purple REDSTONE particle half the size of a regular one.
