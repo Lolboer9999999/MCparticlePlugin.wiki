@@ -42,7 +42,7 @@ This setting can be either true or false. Setting it to true will force particle
 
 **randomOffset: defaults to x=0.0, y=0.0, z=0.0**
 
-This setting will define the range of where particles can spawn and can be visualized as a cuboid around the spawn origin where the amount of particles previously defined can spawn at random locations.
+This setting will define the range of where particles can spawn and can be visualized as a cuboid around the spawn origin where particles can randomly spawn within its borders.
 
 ![image](https://user-images.githubusercontent.com/73173825/222954887-01cec8e8-120a-49e2-80b5-4d78fe0e6f4d.png)
 
