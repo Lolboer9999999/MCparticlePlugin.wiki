@@ -125,3 +125,23 @@ thisIsMyCustomParticle:
     size: 0.5
 ```
 will spawn a purple REDSTONE particle half the size of a regular one.
+
+**DUST_COLOR_TRANSITION particles**
+
+DUST_COLOR_TRANSITION particles work exactly the same as REDSTONE particles with the only difference being that their color changes over time. To set the color the particle needs to change to you have to add the key `colorEnd` and set it's red,green and blue values to a number ranging from 0 to 255.<br />
+for example:
+```
+thisIsMyCustomParticle:
+    type: DUST_COLOR_TRANSITION
+    color:
+      red: 255
+      green: 0
+      blue: 255
+    colorEND:
+      red: 0
+      green: 0
+      blue: 0
+    size: 0.5
+```
+
+will spawn a particle similar to the one in the REDSTONE example but instead of staying purple it will fade to black.
