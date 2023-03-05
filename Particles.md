@@ -83,7 +83,7 @@ A list of directional particles can be found [here](https://github.com/Lolboer99
 
 **SPELL_MOB particles**
 
-When using the particle SPELL_MOB you can set a custom RGB color value. This is done by setting the amount to 0 and adding the key `color:`.<br />
+When using the particle SPELL_MOB or SPELL_MOB_AMBIENT you can set a custom RGB color value. This is done by setting the amount to 0 and adding the key `color:`.<br />
 The values of red, green and blue each range from 0 to 255.<br />
 for example:
 ```
@@ -96,5 +96,18 @@ thisIsMyCustomParticle:
       blue: 0
 ```
 will spawn a yellow particle
+If you use a custom color the key randomOffset will be ignored.
+
+**NOTE particles**
+
+When using NOTE particles it is possible to set the color to 1 of 24 predefined colors. This is done by setting the key amount to 0 and by setting the value of the key extraValue to a number between 0 and 24.<br />
+for example:
+```
+thisIsMyCustomParticle:
+    type: SPELL_MOB
+    amount: 0
+    extraValue: 6
+```
+will spawn a red note.
 If you use a custom color the key randomOffset will be ignored.
 
