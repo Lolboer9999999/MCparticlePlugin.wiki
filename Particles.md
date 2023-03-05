@@ -1,11 +1,11 @@
 # Particles
 This plugin can use all particles listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).
-## how to set up your own particles
-### initial setup
+## How to set up your own particles
+### Initial setup
 First you need to create a file called particle.yml and place it in a folder called skills at ./plugins/Minimap/skills/particle.yml.<br />
 The config file uses the .yml structure more info on how to use that can be found [here](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml).<br />
 At the top of your file you need to add a key called `Particles:` this will hold all the different particles you make.<br />
-### basic particles
+### Basic particles
 A particle can be added by adding a new key with the **unique** name of your particle.
 
 for example:
@@ -20,8 +20,7 @@ Particles:
   thisIsMyCustomParticle:
     type: 
     amount: 
-    forceRender:
-    extraValue:  
+    forceRender:  
     randomOffset:
       x: 
       y: 
@@ -60,11 +59,11 @@ randomOffset:
 
 will randomly spawn the particles in a 1 by 1 by 1 cube.
 
-**extraValue: defaults to 0.0**
+### Special particles
 
-* Directional particles
+**Directional particles**
 
-For directional particles if amount is set to 0 it will spawn one particle with extraValue applied as speed and instead of spawning the particle at a random location it will use randomOffset as a direction vector for the particle to fly to. randomOffset will also accept negative numbers when used as direction.
+For directional particles if amount is set to 0 it will spawn one particle with the value of the key extraValue applied as speed and instead of spawning the particle at a random location it will use randomOffset as a direction vector for the particle to fly to. randomOffset will also accept negative numbers when used as direction.
 extraValue can be set to any positive number.
 
 for example:
@@ -81,4 +80,21 @@ particleVelocity: 10
 
 will spawn a particle with velocity 10 flyinging in the direction x=1, y=-1,z=1.<br />
 A list of directional particles can be found [here](https://github.com/Lolboer9999999/MCparticlePlugin/wiki/Directional-particles).
+
+**SPELL_MOB particles**
+
+When using the particle SPELL_MOB you can set a custom RGB color value. This is done by setting the amount to 0 and adding the key `color:`.<br />
+The values of red, green and blue each range from 0 to 255.<br />
+for example:
+```
+thisIsMyCustomParticle:
+    type: SPELL_MOB
+    amount: 0
+    color:
+      red: 255
+      green: 255
+      blue: 0
+```
+will spawn a yellow particle
+If you use a custom color the key randomOffset will be ignored.
 
