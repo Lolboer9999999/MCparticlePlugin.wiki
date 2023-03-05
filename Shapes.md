@@ -169,5 +169,15 @@ Shapetrees:
       - myCircle1,myPolygon1
       - mySphere1;mySphere2,myTorus1
 ```
-will create an effect where mySphere1 is placed in the shape of myCircle1 and where mySphere2 and myTorus1 are both placed at the same locations defined by myPolygon1.
+will create an effect where mySphere1 is placed in the shape of myCircle1 and where mySphere2 and myTorus1 are both placed at the same locations defined by myPolygon1.<br />
+If you now only want to add a shape to lets say myTorus1 you can use a point "." (or any other non empty character that is not used as the name of a shape) instead of a shape to indicate the end of a branch.<br />
+like this:
+```YAML
+Shapetrees:
+  myUniqueTree:
+    list:
+      - myCircle1,myPolygon1
+      - mySphere1;mySphere2,myTorus1
+      - .;.;myExtraShape
+```
 
