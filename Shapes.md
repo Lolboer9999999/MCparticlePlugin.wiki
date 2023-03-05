@@ -79,7 +79,7 @@ will spawn an ellipse moved by 90 blocks along the x axis.
 
 ### Ellipse
 An ellipse has 2 custom settings being radiusX and the radiusY. These can be set to any positive decimale number.<br />
-![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/polygon.png)<br />
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/ellipse.png)<br />
 for example:
 ```YAML
 myUniqueShape:
@@ -91,7 +91,7 @@ will spawn a circle with a radius of 4.<br />
 
 ### Polygon
 A polygon has 2 extra settings its radius and the amount of vertices/sides. These can be set to any positive decimale number.<br />
-![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/image.png)<br />
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/polygon.png)<br />
 When using a polygon the value of the key `amount:` will define the amount of particles on each side of the polygon instead of the total amount.
 These values can be set by adding the keys `vertices:` and `radius:`.<br />
 for example:
