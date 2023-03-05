@@ -127,5 +127,14 @@ myUniqueShape:
 ```
 will generate a torus with an outer radius of 3.5 and an inner radius of 2.5.
 ### Orbits
+Orbits are very useful to make you shapes more dynamic. Each base shape can be used as path for an orbit. To do this add the key `isOrbit:` and set it to true. When using orbits there are a few extra settings to acces these add the key `orbitSettings:` and add them under there. One of the settings is the period this is the amount of ticks it will take to go from start to finish of the selected shape. The other setting is the type of orbit, the types you can use are listed below.<br />
+
+* **loop**, this is the default value, when the orbit reaches the end of the shape it will start from the beginning.
+* **bounce**, similar to loop but instead of starting over when it reaches the end of the shape it will go in the reverse direction.
+* **grow**, this will slowly generate a shape with the period as the amount of particles.
+* **growLoop**, the same as grow but when it's done it will delete the shape and start over.
+* **shrink**, the reverse of grow.
+* **shrinkLoop**, the reverse of growLoop.
+* **pulse**, a combination of growLoop and shrinkLoop,the shape will grow to it's full size and when it's done it will shrink back to nothing.
 
 ## Shape trees
