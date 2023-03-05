@@ -95,7 +95,7 @@ thisIsMyCustomParticle:
       green: 255
       blue: 0
 ```
-will spawn a yellow particle
+will spawn a yellow particle.<br />
 If you use a custom color the key randomOffset will be ignored.
 
 **NOTE particles**
@@ -108,6 +108,6 @@ thisIsMyCustomParticle:
     amount: 0
     extraValue: 6
 ```
-will spawn a red note.
+will spawn a red note.<br />
 If you use a custom color the key randomOffset will be ignored.
 
