@@ -69,12 +69,13 @@ extraValue can be set to any positive number.
 for example:
 
 ```
-amount: 0
-randomOffset:
-  x: 1.0
-  y: -1.0
-  z: 1.0
-particleVelocity: 10
+thisIsMyCustomParticle:
+  amount: 0
+  randomOffset:
+    x: 1.0
+    y: -1.0
+    z: 1.0
+  particleVelocity: 10
 
 ```
 
