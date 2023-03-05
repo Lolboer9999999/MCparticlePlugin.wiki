@@ -11,7 +11,7 @@ In your file you need to add a key called `Shapes:` this will hold all the diffe
 ### Global settings
 These are the settings that are used by every shape. First to make a shape you need to add a key with the unique name of your shape.<br />
 for example:
-```
+```YAML
 Shapes:
   myUniqueShape:
 ```
@@ -19,21 +19,19 @@ Then the settings can be added underneath the name of your shape. The different 
 #### shapeType
 This is one of the most important settings as this is where you chose what type of shape you want to use. Its values can be ellipse, polygon, sphere or torus (= not case sensitive).<br />
 for example:
-```
-Shapes:
-  myUniqueShape: 
-    shapeType: ellipse
+```YAML
+myUniqueShape: 
+  shapeType: ellipse
 ```
 will create an ellipse.
 
 #### Amount
 This is the amount of particles that will be spawned. It can be any whole positive number bigger than 0, though it is recommended to keep this as low as possible to increase performance. To use it simply add a key called `amount:`<br />
 for example
-```
-Shapes:
-  myUniqueShape: 
-    shapeType: ellipse
-    amount: 20
+```YAML
+myUniqueShape: 
+  shapeType: ellipse
+  amount: 20
 ```
 will spawn 20 particles spread evenly in the shape of an ellipse.<br />
 The default value of amount is 10.
@@ -42,13 +40,12 @@ The default value of amount is 10.
 This setting is where you select the particles you made in [this section of the guide](https://github.com/Lolboer9999999/MCparticlePlugin/wiki/Particles).
 To use it you need to add the key `particles:` and add the unique name of all the particles you want to use.<br />
 for example:
-```
-Shapes:
-  myUniqueShape: 
-    shapeType: ellipse
-    particles:
-      - myUniqueParticle1
-      - myUniqueParticle2
+```YAML
+myUniqueShape: 
+  shapeType: ellipse
+  particles:
+    - myUniqueParticle1
+    - myUniqueParticle2
 ```
 will spawn 10 particles of the type myUniqueParticle1 and 10 particles of the type myUniqueParticle2.<br />
 This list is not case sensitive so capital letters cannot be used to differentiate between 2 particles.
@@ -57,33 +54,56 @@ This list is not case sensitive so capital letters cannot be used to differentia
 This is the relative rotation the shape will spawn at. To use it add a key called `angularOffset:` and set its yaw, pitch, and roll values.
 The unit of these values is degrees and setting it to 360 is the same as 0 as it is a full rotation. You can use both positive and negative numbers and whole or decimal numbers.<br />
 for example:
-```
-Shapes:
-  myUniqueShape:
-    shapeType: ellipse
-    angularOffset:
-      yaw: 90
-      pitch: 0
-      roll: 0
+```YAML
+myUniqueShape:
+  shapeType: ellipse
+  angularOffset:
+    yaw: 90
+    pitch: 0
+    roll: 0
 ```
 will spawn an ellipse rotated by 90°.
 
 #### LinearOffset
 This setting is similar to angularOffset but instead of rotating it moves your shape. To use it add a key called `linearOffset:` and set its x, y, and z values. You can use both positive and negative numbers and whole or decimal numbers.<br />
 for example:
-```
-Shapes:
-  myUniqueShape:
-    shapeType: ellipse
-    linearOffset:
-      x: 90
-      y: 0
-      z: 0
+```YAML
+myUniqueShape:
+  shapeType: ellipse
+  linearOffset:
+    x: 90
+    y: 0
+    z: 0
 ```
 will spawn an ellipse moved by 90 blocks along the x axis.
 
 ### Ellipse
+An ellipse has 2 custom settings being radiusX and the radiusY. These can be set to any positive decimale number.<br />
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/ellipse.png)<br />
+for example:
+```YAML
+myUniqueShape:
+  shapeType: ellipse
+  radiusX: 4
+  radiusY: 4
+```
+will spawn a circle with a radius of 4.<br />
+
 ### Polygon
+A polygon has 2 extra settings its radius and the amount of vertices/sides. These can be set to any positive decimale number.<br />
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/image.png)<br />
+When using a polygon the value of the key `amount:` will define the amount of particles on each side of the polygon instead of the total amount.
+These values can be set by adding the keys `vertices:` and `radius:`.<br />
+for example:
+```YAML
+myUniqueShape:
+  shapeType: polygon
+  amount: 5
+  radius: 4
+  vertices: 5
+```
+will generate a pentagon with a radius of 5 with 5 particles on each side.
+
 ### Sphere
 ### Torus
 ### Orbits
