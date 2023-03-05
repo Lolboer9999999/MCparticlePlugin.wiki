@@ -21,7 +21,7 @@ Particles:
     type: 
     amount: 
     forceRender:
-    particleVelocity:  
+    extraValue:  
     randomOffset:
       x: 
       y: 
@@ -47,7 +47,7 @@ This setting will define the range of where particles can spawn and can be visua
 
 ![image](https://user-images.githubusercontent.com/73173825/222954887-01cec8e8-120a-49e2-80b5-4d78fe0e6f4d.png)
 
-The length of the sides of the cuboid are defined by the x, y and z values wich can each range from 0.0 to any positive number smaller then 2147483647.
+The length of the sides of the cuboid are defined by the x, y and z values wich can each range from 0.0 to any positive number smaller than 2147483647.
 
 for example:
 
@@ -58,8 +58,27 @@ randomOffset:
   z: 1.0
 ```
 
-will randomly spawn the particles in a 1*1*1 cube.
+will randomly spawn the particles in a 1 by 1 by 1 cube.
 
-**particleVelocity: defaults to 0**
+**extraValue: defaults to 0.0**
 
-If amount is set to 0 it will spawn one particle with this speed applied
+* Directional particles
+
+For directional particles if amount is set to 0 it will spawn one particle with extraValue applied as speed and instead of spawning the particle at a random location it will use randomOffset as a direction vector for the particle to fly to. randomOffset will also accept negative numbers when used as direction.
+extraValue can be set to any positive number.
+
+for example:
+
+```
+amount: 0
+randomOffset:
+  x: 1.0
+  y: -1.0
+  z: 1.0
+particleVelocity: 10
+
+```
+
+will spawn a particle with velocity 10 flyinging in the direction x=1, y=-1,z=1.<br />
+A list of directional particles can be found here.
+
