@@ -10,12 +10,12 @@ A particle can be added by adding a new key with the **unique** name of your par
 
 for example:
 
-```
+```YAML
 Particles:
   thisIsMyCustomParticle:
 ```
 Each particle has some extra settings you can change to get the exact particle you want. These are added beneath the name of your particle like so.
-```
+```YAML
 Particles:
   thisIsMyCustomParticle:
     type: 
@@ -49,8 +49,7 @@ This setting will define the range of where particles can spawn and can be visua
 The length of the sides of the cuboid are defined by the x, y and z values wich can each range from 0.0 to any positive number smaller than 2147483647.
 
 for example:
-
-```
+```YAML
 randomOffset:
   x: 1.0
   y: 1.0
@@ -67,8 +66,7 @@ For directional particles if amount is set to 0 it will spawn one particle with 
 extraValue can be set to any positive number.
 
 for example:
-
-```
+```YAML
 thisIsMyCustomParticle:
   amount: 0
   randomOffset:
@@ -87,7 +85,7 @@ A list of directional particles can be found [here](https://github.com/Lolboer99
 When using the particle SPELL_MOB or SPELL_MOB_AMBIENT you can set a custom RGB color value. This is done by setting the amount to 0 and adding the key `color:`.<br />
 The values of red, green and blue each range from 0 to 255 and will default to 255.<br />
 for example:
-```
+```YAML
 thisIsMyCustomParticle:
     type: SPELL_MOB
     amount: 0
@@ -103,7 +101,7 @@ If you use a custom color the key randomOffset will be ignored.
 
 When using NOTE particles it is possible to set the color to 1 of 24 predefined colors. This is done by setting the key amount to 0 and by setting the value of the key extraValue to a number between 0 and 24.<br />
 for example:
-```
+```YAML
 thisIsMyCustomParticle:
     type: SPELL_MOB
     amount: 0
@@ -116,7 +114,7 @@ If you use a custom color the key randomOffset will be ignored.
 
 REDSTONE particles work just like regular particles but with extra settings to change the color and size. To change the color all you have to do is add the key `color:` and set it's red,green and blue values to a number ranging from 0 to 255. To change the size you need to add the key `size:` and set it to any positive value.<br />
 for example:
-```
+```YAML
 thisIsMyCustomParticle:
     type: REDSTONE    
     color:
@@ -132,7 +130,7 @@ The color will default to white and the size will default to 1.0.
 
 DUST_COLOR_TRANSITION particles work exactly the same as REDSTONE particles with the only difference being that their color changes over time. To set the color the particle needs to change to you have to add the key `colorEnd` and set it's red,green and blue values to a number ranging from 0 to 255.<br />
 for example:
-```
+```YAML
 thisIsMyCustomParticle:
     type: DUST_COLOR_TRANSITION
     color:
@@ -153,7 +151,7 @@ Both colors will default to white and the size will default to 1.0.
 
 For the particles ITEM_CRACK, BLOCK_CRACK, BLOCK_DUST,BLOCK_MARKER and FALLING_DUST it is possible to change the texture based on the selected block material. You can select a material by adding the key `material:` and setting it to on of the materials found in [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). **CAUTION** for all particles but ITEM_CRACK you can only use materials that are placeable blocks.<br />
 for example
-```
+```YAML
 thisIsMyCustomParticle:
     type: ITEM_CRACK
     material: STONE
@@ -165,7 +163,7 @@ The key material will default to DIRT.
 
 The VIBRATION particle is a particle that will move from one location to another. This can be controlled by adding the key `destination` and setting its x, y and z value. The particle will then move from its origin to the destination relative to the origin. The time the particle takes to go from A to B is defined by the key `arrivalTime:`. This key can be set to any positive whole number and the particle will then take that amount of ticks to reach its destination.<br />
 for example:
-```
+```YAML
 thisIsMyCustomParticle:
     type: VIBRATION
     arrivalTime: 100
