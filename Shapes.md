@@ -135,6 +135,39 @@ Orbits are very useful to make you shapes more dynamic. Each base shape can be u
 * **growLoop**, the same as grow but when it's done it will delete the shape and start over.
 * **shrink**, the reverse of grow.
 * **shrinkLoop**, the reverse of growLoop.
-* **pulse**, a combination of growLoop and shrinkLoop,the shape will grow to it's full size and when it's done it will shrink back to nothing.
+* **pulse**, a combination of growLoop and shrinkLoop,the shape will grow to it's full size and when it's done it will shrink back to nothing.<br />
+<br />
+for example
+```YAML
+myUniqueShape:
+  shapeType: ellipse
+  isOrbit: true
+  orbitSettings:
+    period: 100
+    type: grow
+```
+will gradually generate an ellipse.
 
 ## Shape trees
+Shape trees are used to combine shapes into complex effects to make one you have to follow a specific syntax. To make a shape you first need to create a file called particle.yml and place it in a folder called skills at ./plugins/Minimap/skills/particle.yml.
+The config file uses the .yml structure more info on how to use that can be found [here](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml).
+In your file you need to add a key called `ShapeTrees:` this will hold all the different shapetrees you make.<br />
+A shape tree can be visualized using a mindmap. When making a shape tree you first add a key with the unique name of your tree and then add the key `list:` under it.<br />
+for example:
+```YAML
+Shapetrees:
+  myUniqueTree:
+    list:
+```
+In the list you add all the base shapes you want to use in the effect. When adding them side by side you need to seperate them using a semicolon ";".
+When expanding down you basically add the new shape to every point of the old one so if you for example have a circle of 6 points and you add another circle below that you will get 6 circles at the location of the points of the first one. It is also possible to branch, to do that you add 2 shapes next to each other devided by a comma ",". **You can never have more or less semicolons on a lower line than the amount of semicolons and commas of the line above combined**.<br />
+for example:
+```YAML
+Shapetrees:
+  myUniqueTree:
+    list:
+      - myCircle1,myPolygon1
+      - mySphere1;mySphere2,myTorus1
+```
+will create an effect where mySphere1 is placed in the shape of myCircle1 and where mySphere2 and myTorus1 are both placed at the same locations defined by myPolygon1.
+
