@@ -114,9 +114,18 @@ myUniqueShape:
 ```
 will spawn a sphere with a radius of 3.
 ### Torus
-Homer Simpsons favorite shape is the torus, to create one all you have to do is set its toroidal radius (R), its poloidal (r) radius and the density.
-![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/torus.png)
-
+Homer Simpsons favorite shape is the torus, to create one all you have to do is set its toroidal radius (R), its poloidal (r) radius and the density.<br />
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/torus.png)<br />
+To do this add the keys `toroidalRadius:`, `poloidalRadius` and `density`. These can be set to any positive decimale number.<br />
+for example:
+```YAML
+myUniqueShape:
+  shapeType: torus
+  toroidalRadius: 3
+  poloidalRadius: 0.5
+  density: 1
+```
+will generate a torus with an outer radius of 3.5 and an inner radius of 2.5.
 ### Orbits
 
 ## Shape trees
