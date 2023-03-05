@@ -29,7 +29,7 @@ Particles:
 
 **type: defaults to SMALL_FLAME**
 
-This setting is used to select what minecraft particle you want to use as a base. There are a variety of options defined [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).
+This setting is used to select what minecraft particle you want to use as a base. There are a variety of options listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).
 to choose a particle simply type the name of the particle in full caps after the key like this `type: SMALL_FLAME`
 
 **amount: defaults to 1**
@@ -159,3 +159,20 @@ thisIsMyCustomParticle:
 ```
 will spawn a particle colored with parts of the texture of stone.<br />
 The key material will default to DIRT.
+
+#### VIBRATION particles
+
+The VIBRATION particle is a particle that will move from one location to another. This can be controlled by adding the key `destination` and setting its x, y and z value. The particle will then move from its origin to the destination relative to the origin. The time the particle takes to go from A to B is defined by the key `arrivalTime:`. This key can be set to any positive whole number and the particle will then take that amount of ticks to reach its destination.<br />
+for example:
+```
+thisIsMyCustomParticle:
+    type: VIBRATION
+    arrivalTime: 100
+    destination:
+      x: 0
+      y: 10
+      z: 0
+```
+will take 100 ticks aka 5sec to move 10 blocks along its y axis
+
+
