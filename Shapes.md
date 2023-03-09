@@ -4,7 +4,7 @@ When using this plugin you can make use of 4 basic shapes that can then be combi
 The four base shapes are Ellipses, polygons, spheres and toruses. Each of these have their own unique settings to define like: size, radius, etc.<br />
 They also have a few common settings like the amount of particles or the rotation.
 ### Initial setup
-To make a shape you first need to create a file called particle.yml and place it in a folder called skills at ./plugins/Minimap/skills/particle.yml.
+To make a shape you first need to create a .yml file, you can have multiple and you can name it anything you want, and place it in a folder called `shapes` at `./plugins/Minimap/shapes/yourFile.yml`.
 The config file uses the .yml structure more info on how to use that can be found [here](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml).
 In your file you need to add a key called `Shapes:` this will hold all the different shapes you make.
 
