@@ -1,5 +1,5 @@
 # Shapes
-When using this plugin you can make use of 4 basic shapes that can then be combined into intriguing and complex effects.
+When using this plugin you can make use of 4 basic shapes that can then be combined into intriguing and complex effects using [shape trees](https://github.com/Lolboer9999999/MCparticlePlugin/wiki/Shape-trees).
 ## Base Shapes
 The four base shapes are Ellipses, polygons, spheres and toruses. Each of these have their own unique settings to define like: size, radius, etc.<br />
 They also have a few common settings like the amount of particles or the rotation.
