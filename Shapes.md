@@ -148,7 +148,7 @@ myUniqueShape:
 will gradually generate an ellipse.
 
 ## Shape trees
-Shape trees are used to combine shapes into complex effects to make one you have to follow a specific syntax. To make a shape you first need to create a file called particle.yml and place it in a folder called skills at ./plugins/Minimap/skills/particle.yml.
+Shape trees are used to combine shapes into complex effects to make one you have to follow a specific syntax. To make a shape you first need to create a .yml file, you can have multiple and it can be called anything you want, and place it in a folder called `shapeTrees` at `./plugins/Minimap/shapeTrees/yourFile.yml.`
 The config file uses the .yml structure more info on how to use that can be found [here](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml).
 In your file you need to add a key called `ShapeTrees:` this will hold all the different shapetrees you make.<br />
 A shape tree can be visualized using a mindmap. When making a shape tree you first add a key with the unique name of your tree and then add the key `list:` under it.<br />
