@@ -136,7 +136,6 @@ Orbits are very useful to make you shapes more dynamic. Each base shape can be u
 * **shrink**, the reverse of grow.
 * **shrinkLoop**, the reverse of growLoop.
 * **pulse**, a combination of growLoop and shrinkLoop,the shape will grow to it's full size and when it's done it will shrink back to nothing.<br />
-<br />
 for example
 ```YAML
 myUniqueShape:
