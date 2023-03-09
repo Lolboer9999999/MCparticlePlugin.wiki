@@ -2,7 +2,7 @@
 This plugin can use all particles listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).
 ## How to set up your own particles
 ### Initial setup
-First you need to create a file called particle.yml and place it in a folder called skills at ./plugins/Minimap/skills/particle.yml.<br />
+First you need to create a .yml file, you can have multiple and it can be called anything, and place it in a folder called `particles` at `./plugins/Minimap/particles/yourFile.yml.`<br />
 The config file uses the .yml structure more info on how to use that can be found [here](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml).<br />
 At the top of your file you need to add a key called `Particles:` this will hold all the different particles you make.<br />
 ### Basic particles
