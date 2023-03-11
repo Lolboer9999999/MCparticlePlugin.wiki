@@ -37,3 +37,7 @@ When adding a vector array each vector and value needs to be separated by a uniq
 
 #### isAnimated
 When adding a custom vector array it is even possible to animate it either by using isOrbit or by setting the key `isAnimated` to true. When doing the latter each vector array in the list will represent one frame of your animation and if it is set to false only the first frame will be used as your shape and the rest will be ignored. Setting `isAnimated` to true will also disable the use of `isOrbit`. When `isOrbit` is set to true and `isAnimated` is set to false the plugin will loop through the first array in the list based on your orbit settings.
+
+
+## .obj to custom shape
+As stated before there is also a tool that can be used to easily convert 3d objects to custom shapes. The tool can be found [here](https://github.com/Lolboer9999999/MCparticlePlugin/tree/main/objToVectorShape). You can either download the .exe or compile it yourself.
