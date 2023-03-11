@@ -1,1 +1,32 @@
 # Custom shapes
+When creating an effect there may be scenarios where the [base shapes](https://github.com/Lolboer9999999/MCparticlePlugin/wiki/Shapes) are not enough to do whatever your trying. In that case custom shapes is what your looking for as they can be anything you want. Making one is exactly the same as regular base shapes so this part of the guide will only explain the extra settings you need to add.<br />
+### Settings
+There are four extra settings when making a custom shape `customVectorSeparator`, `customValueSeparator`, `isAnimated` and `customVectorArray`.<br />
+for example:
+```
+Shapes:
+  yourCustomShape:
+    shapeType: customShape
+    particles:
+      - yourParticleEffect
+    angularOffset:
+      roll: 0
+      pitch: 0
+      yaw: 0
+    linearOffset:
+      roll: 0
+      pitch: 0
+      yaw: 0
+    customVectorSeparator: ;
+    customValueSeparator: ","
+    isAnimated: false
+    customVectorArray:
+      - 0,0,0;1,1,1;2,2,2;3,3,3;4,4,4
+```
+will create a custom shape in the form of a line.<br />
+
+#### customVectorArray
+The most important part of a custom shape is the vector array, in this part you will put the data that will describe what your shape looks like. You need to enter a collection of vectors where each vector describes a point on your shape where particles will spawn. In the example above it is a line. Since randomly guessing where a point should go is not very conveniënt it is possible to use any graphing software you want that can display a collection of points and then simply copy those over.
+
+#### customVectorSeparator/customValueSeparator
+When creating 
