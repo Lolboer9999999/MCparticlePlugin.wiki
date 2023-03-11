@@ -40,4 +40,31 @@ When adding a custom vector array it is even possible to animate it either by us
 
 
 ## .obj to custom shape
-As stated before there is also a tool that can be used to easily convert 3d objects to custom shapes. The tool can be found [here](https://github.com/Lolboer9999999/MCparticlePlugin/tree/main/objToVectorShape). You can either download the .exe or compile it yourself.
+As stated before there is also a tool that can be used to easily convert 3d objects to custom shapes. The tool can be found [here](https://github.com/Lolboer9999999/MCparticlePlugin/tree/main/objToVectorShape). You can either download the .exe or compile it yourself. You can use any .obj file but to get the best result you can follow the guide below.<br />
+
+### converting 3d objects using blender and [objToVectorShape.exe](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/objToVectorShape/objToVectorShape.exe)
+
+#### Step 1
+First you need to import the file you want to use into blender or create a new object yourself.
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/car.png)
+
+#### Step 2
+If you have a low poly model like in the example its best to subdivide it to get a higher resolution. To do this go into modeling mode right click on your model and select subdivide. Repeat this step until you'r happy with the number of vertices.
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/car2.png)
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/car3.png)
+
+#### Step 3
+Go into the geometry nodes tab, select your model and add a new geometry node. Then copy the nodes from the example and adjust the setting until you have to amount of particles you want. You can use set point radius to get a kind of preview of what the model will look like.<br />
+**Before exporting it is very important to add the "points to vertices" node, otherwise your file will be empty when exporting.**
+
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/car4.png)
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/car5.png)
+
+#### Step 4
+Select your object and export it as `Wavefront (.obj)` using the settings in the example. Make sure you set `limit to selected only` to true, the other settings aren't as important as they will just increase the file size with stuff you don't need.
+
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/car6.png)
+![](https://github.com/Lolboer9999999/MCparticlePlugin/blob/main/wiki_Images/car7.png)
+
+#### Step 5
+Now that you have a .obj file you can open the objToVectorShape.exe program. First press the `select file` button and import you .obj file. If the import was successful you can press the `start process` button to start converting the data to a custom shape. Finally if all went well you can press the save file to save your new .yml file to the location you want.
