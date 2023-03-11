@@ -127,7 +127,7 @@ myUniqueShape:
 ```
 will generate a torus with an outer radius of 3.5 and an inner radius of 2.5.
 ### Orbits
-Orbits are very useful to make you shapes more dynamic. Each base shape can be used as path for an orbit. To do this add the key `isOrbit:` and set it to true. When using orbits there are a few extra settings to acces these add the key `orbitSettings:` and add them under there. One of the settings is the period this is the amount of ticks it will take to go from start to finish of the selected shape. The other setting is the type of orbit, the types you can use are listed below.<br />
+Orbits are very useful to make you shapes more dynamic. Each base shape can be used as path for an orbit. To do this add the key `isOrbit:` and set it to true. When using orbits there are a few extra settings to acces these add the key `orbitSettings:` and add them under there. One of the settings is `orbitCount` this is the amount of points that will orbit on the selected shape. The other setting is the type of orbit, the types you can use are listed below. When using orbits the key `amount` will define how long one point will take to go over the full shape where an amount of 20 equals 20 ticks or 1 second when using no delays.<br />
 
 * **loop**, this is the default value, when the orbit reaches the end of the shape it will start from the beginning.
 * **bounce**, similar to loop but instead of starting over when it reaches the end of the shape it will go in the reverse direction.
@@ -140,9 +140,10 @@ for example
 ```YAML
 myUniqueShape:
   shapeType: ellipse
+  amount: 100
   isOrbit: true
   orbitSettings:
-    period: 100
+    orbitCount: 1
     type: grow
 ```
 will gradually generate an ellipse.
